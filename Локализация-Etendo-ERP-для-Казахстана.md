@@ -11,6 +11,8 @@
 * финансы;
 * бухгалтерский учет.
 
+![ERP Core + API + сервисы + мобильные приложения + внешние системы](https://github.com/svininykh/etendo-translation-ru/blob/d5996d4a13574c108ef9e2935290bc0b8e6dbedf/img/Etendo_ERP_Core_Maintenance_Complex.png)
+
 **Казахстанская локализация**
 * национальная валюта теңге(₸/KZT);
 * казахский и русский языки;

@@ -2,7 +2,6 @@
 
 Это эволюцию open-source ERP-платформы от Compiere через Openbravo к Etendo.
 
-
 ![Compiere → Openbravo → Etendo](https://github.com/svininykh/etendo-translation-ru/blob/ffb703b657af1bb680e3a0825fe004c1df344397/img/Compiere_Openbravo_Etendo_ERP.png)
 
 ## Compiere — истоки проекта
@@ -27,7 +26,7 @@ Compiere стал одним из первых широко известных o
 
 В 2006 году Tecnicia была переименована в Openbravo, а на рынок вышел Openbravo ERP. Главным преимуществом стало использование open-source модели: исходный код ERP был опубликован и стал доступен разработчикам и компаниям. Openbravo ERP распространялся под Openbravo Public License, основанной на Mozilla Public License. По сути, это был переход от традиционной закрытой ERP-модели к подходу: 
 
-**исходный код → сообщество → расширения → локализация → интеграция**
+![исходный код → сообщество → расширения → локализация → интеграция](https://github.com/svininykh/etendo-translation-ru/blob/d5996d4a13574c108ef9e2935290bc0b8e6dbedf/img/Etendo_ERP_Core_Module_Local_Integration.png)
 
 В 2007 году Openbravo приобрела open-source POS-систему LibrePOS, которая впоследствии стала основой POS-направления Openbravo. А к 2010 году Openbravo сообщала о 1,5 млн накопленных загрузок, что показывает масштаб распространения проекта в open-source сообществе. ERP постепенно превращался не просто в готовую программу, а в платформу, которую можно было адаптировать под отрасль, страну и конкретное предприятие.
 
@@ -40,7 +39,7 @@ Compiere стал одним из первых широко известных o
 ## Etendo — будущее проекта
 Имменно прекращение поддержки Community Edition в проекте Openbravo стало толчком к запуску нового проекта Etendo ERP. : Etendo не начинался с нуля. Его запуск был связан с передачей интеллектуальных прав на ERP-часть Openbravo команде, которая много лет эту платформу развивала.
 
-![Etendo ERP]()
+![Etendo ERP](https://marketplace.etendo.cloud/assets/img/logo-etendo-2.png)
 
 В 2021 году стартовал проект Etendo ERP, взявший за основу последний открытый исходный код Openbravo ERP версии 21Q3.2. При этом Etendo и Openbravo стали независимыми продуктами и компаниями. Etendo унаследовал основную ERP-функциональность Openbravo, но получил собственную стратегию дальнейшего развития. На момент запуска Etendo не был «новой ERP». Он унаследовал зрелую основу:
 * финансовый учёт;
@@ -92,7 +91,7 @@ Compiere стал одним из первых широко известных o
 ### Etendo RX
 Etendo также развивает Etendo RX — реактивную архитектуру для интеграций и современных сервисов. Это позволяет двигаться от монолитной модели классической ERP к комбинации:
 
-**ERP Core + API + сервисы + мобильные приложения + внешние системы.**
+![ERP Core + API + сервисы + мобильные приложения + внешние системы](https://github.com/svininykh/etendo-translation-ru/blob/d5996d4a13574c108ef9e2935290bc0b8e6dbedf/img/Etendo_ERP_Core_Maintenance_Complex.png)
 
 Это особенно важно, когда Etendo становится центральной системой предприятия и должен взаимодействовать с:
 * банками;

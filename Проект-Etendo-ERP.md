@@ -1,4 +1,4 @@
-# Проект Etendo ERP # 
+# История проекта # 
 
 Это эволюцию open-source ERP-платформы от Compiere → Openbravo → Etendo.
 

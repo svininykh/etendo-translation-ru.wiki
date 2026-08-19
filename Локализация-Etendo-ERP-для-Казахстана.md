@@ -1,3 +1,5 @@
+![Etendo ERP Kazakhstan](https://github.com/svininykh/etendo-translation-ru/blob/5f265e91faa7905419c9ed05a7c4a87e949a9e93/img/Etendo_ERP_Kazakhstan_big_logo.png)
+
 Одно из ключевых преимуществ Etendo для Казахстана — возможность создать отдельный Kazakhstan Localization Pack, при этом не изменяя ядро ERP.
 
 **Базовая платформа**
@@ -10,7 +12,7 @@
 * бухгалтерский учет.
 
 **Казахстанская локализация**
-* национпльная валюта теңге(₸/KZT);
+* национальная валюта теңге(₸/KZT);
 * казахский и русский языки;
 * казахстанский план счетов;
 * НДС;

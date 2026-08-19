@@ -1,0 +1,1 @@
+[История Etendo ERP](https://github.com/svininykh/etendo-translation-ru/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F-Etendo-ERP)

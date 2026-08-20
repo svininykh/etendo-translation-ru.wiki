@@ -11,4 +11,22 @@
 5. Успешно выполненный процесс верификации создаст новые записи для этого языка в базе данных приложения.
 ![Новый язык создан](https://github.com/svininykh/etendo-translation-ru/blob/3733d2e5d6b878c2aa48d7f2de5c23d9eac961be/img/Etendo_ERP_New_Language_Created.png)
 
-## Экспортировать и импортировать перевод
+## Импортировать перевод
+
+1. Предварительно скачаем файлы с переводом и скопируем их в созданную заранее папку `attachments`.
+```
+./etendo_core/
+  |-attachments
+    |-lang
+      |-ru_KZ
+```
+2. Переходим в раздел импорта и экспорта переводов.
+![Меню процесса иморта и экспорта](https://github.com/svininykh/etendo-translation-ru/blob/3733d2e5d6b878c2aa48d7f2de5c23d9eac961be/img/Etendo_ERP_Menu_Import_Export.png)
+3. Выбираем созданный заранее новый язык.
+![Выбор языка](https://github.com/svininykh/etendo-translation-ru/blob/3733d2e5d6b878c2aa48d7f2de5c23d9eac961be/img/Etendo_ERP_Import_Select.png)
+4. Запускаем процесс импортирования файлов перевода в приложение и ожидаем его успешного завершения.
+![Импорт выполнен](https://github.com/svininykh/etendo-translation-ru/blob/3733d2e5d6b878c2aa48d7f2de5c23d9eac961be/img/Etendo_ERP_Import_Completed.png)
+5. Выходим из приложения.
+![Выход](https://github.com/svininykh/etendo-translation-ru/blob/3733d2e5d6b878c2aa48d7f2de5c23d9eac961be/img/Etendo_ERP_Logout.png)
+6. Войдя вновь в приложение появится возможность выбрать новый язык.
+![Выбор языка](https://github.com/svininykh/etendo-translation-ru/blob/3733d2e5d6b878c2aa48d7f2de5c23d9eac961be/img/Etendo_ERP_Select_Language.png)

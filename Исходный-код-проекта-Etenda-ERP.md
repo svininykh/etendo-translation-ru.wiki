@@ -28,5 +28,9 @@ $ cd etendo_core
 cp gradle.properties.template gradle.properties
 ```
 2. Вы можете отредактировать файл `gradle.properties`, обновив переменные в нём или использовать значения по-умолчанию.
+```bas
+nano gradle.properties
+```
+
 
 

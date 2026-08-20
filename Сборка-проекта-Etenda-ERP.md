@@ -35,6 +35,11 @@ nano gradle.properties
 ```bash
 ./gradlew setup
 ```
+Иногда перед запускам этой команды требуется задать значение переменной `JAVA_HOME`
+```bash
+export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
+```
+
 4. Запускаем создание первоначальной базы данных и сборку исходного кода.
 ```bash
 ./gradlew install
@@ -43,7 +48,7 @@ nano gradle.properties
 ```bash
 ./gradlew smartbuild
 ```
-Это команда разместит содержимое папки `webContent` в `tomcat/webapps`, а для этого может потребуется задать значение переменной `$CATALINA_HOME`.
+Эта команда разместит содержимое папки `webContent` в `tomcat/webapps`, а для этого может потребуется задать значение переменной `$CATALINA_HOME`.
 
 6. По итогу, запуcrftv Tomcat и открываем [https://localhost:8080/etendo]
 7. По-умолчанию при первоначальной установки для подключения логин `admin` и пароль `admin`

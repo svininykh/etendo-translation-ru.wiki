@@ -35,7 +35,7 @@ nano gradle.properties
 ```bash
 ./gradlew setup
 ```
-Иногда перед запускам этой команды требуется задать значение переменной `JAVA_HOME`
+Иногда перед запускам этой команды требуется задать значение переменной `$JAVA_HOME`
 ```bash
 export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
 ```
@@ -49,9 +49,14 @@ export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
 ./gradlew smartbuild
 ```
 Эта команда разместит содержимое папки `webContent` в `tomcat/webapps`, а для этого может потребуется задать значение переменной `$CATALINA_HOME`.
+```bash
+export CATALINA_HOME=/opt/apache-tomcat-9.0.91
+```
 
 6. По итогу, запуcrftv Tomcat и открываем [https://localhost:8080/etendo]
 7. По-умолчанию при первоначальной установки для подключения логин `admin` и пароль `admin`
+
+![Etendo Login Screen](https://github.com/svininykh/etendo-translation-ru/blob/165159451701bce572a41de412b090ff656310ef/img/Etendo_ERP_Login_Screen.png)
 
 
 

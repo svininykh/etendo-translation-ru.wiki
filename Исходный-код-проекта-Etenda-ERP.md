@@ -28,9 +28,26 @@ $ cd etendo_core
 cp gradle.properties.template gradle.properties
 ```
 2. Вы можете отредактировать файл `gradle.properties`, обновив переменные в нём или использовать значения по-умолчанию.
-```bas
+```bash
 nano gradle.properties
 ```
+3. Запускаем создание конфигурационных файлов.
+```bash
+./gradlew setup
+```
+4. Запускаем создание первоначальной базы данных и сборку исходного кода.
+```bash
+./gradlew install
+```
+5. Размещаем Etendo в Tomcat:
+```bash
+./gradlew smartbuild
+```
+Это команда разместит содержимое папки `webContent` в `tomcat/webapps`, а для этого может потребуется задать значение переменной `$CATALINA_HOME`.
+
+6. По итогу, запуcrftv Tomcat и открываем [https://localhost:8080/etendo]
+
+7. По-умолчанию при первоначальной установки для подключения логин `admin` и пароль `admin`
 
 
 

@@ -44,6 +44,7 @@ nano gradle.properties
 ./gradlew smartbuild
 ```
 Это команда разместит содержимое папки `webContent` в `tomcat/webapps`, а для этого может потребуется задать значение переменной `$CATALINA_HOME`.
+
 6. По итогу, запуcrftv Tomcat и открываем [https://localhost:8080/etendo]
 7. По-умолчанию при первоначальной установки для подключения логин `admin` и пароль `admin`
 

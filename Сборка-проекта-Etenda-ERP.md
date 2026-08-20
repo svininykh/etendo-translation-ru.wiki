@@ -22,7 +22,7 @@ git clone --branch 26.2.8 --single-branch --depth 1 https://github.com/etendosof
 $ cd etendo_core
 ```
 
-## Конфигурация
+# Конфигурация
 1. Для сборки и развертывания экземпляра Etendo Core необходимо настроить переменные конфигурации, а для этого нужно создать копию файла `gradle.properties.template`.
 ```bash
 cp gradle.properties.template gradle.properties
@@ -44,9 +44,7 @@ nano gradle.properties
 ./gradlew smartbuild
 ```
 Это команда разместит содержимое папки `webContent` в `tomcat/webapps`, а для этого может потребуется задать значение переменной `$CATALINA_HOME`.
-
 6. По итогу, запуcrftv Tomcat и открываем [https://localhost:8080/etendo]
-
 7. По-умолчанию при первоначальной установки для подключения логин `admin` и пароль `admin`
 
 
